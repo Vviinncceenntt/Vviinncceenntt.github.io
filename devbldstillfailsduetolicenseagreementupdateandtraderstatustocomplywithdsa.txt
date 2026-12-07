@@ -1,0 +1,40 @@
+vviiv@Vivian MINGW64 /c/devbld/swiss-round-calculator/mobile (main)
+$ eas build --profile development --platform ios
+Resolved "development" environment for the build. Learn more: https://docs.expo.dev/eas/environment-variables/#setting-the-environment-for-your-builds
+No environment variables with visibility "Plain text" and "Sensitive" found for the "development" environment on EAS.
+
+
+
+√ Using remote iOS credentials (Expo server)
+
+If you provide your Apple account credentials we will be able to generate all necessary build credentials and fully validate them.
+This is optional, but without Apple account access you will need to provide all the missing values manually and we can only run minimal validation on them.
+√ Do you want to log in to your Apple account? ... yes
+
+› Log in to your Apple Developer account to continue
+√ Apple ID: ... vv_ii_nn_cc_ee_nn_tt@yahoo.com.hk
+› Restoring session C:\Users\vviiv\.app-store\auth\vv_ii_nn_cc_ee_nn_tt@yahoo.com.hk\cookie
+› Team Man Chong Wong (39QG22L9DU)
+(node:11732) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+› Provider Man Chong Wong (129159684)
+√ Logged in Local session
+× Failed to register bundle identifier name.manchongwong.swissroundcalculator
+
+Messages from App Store Connect:
+
+› Apple Developer Program License Agreement Updated
+The Apple Developer Program License Agreement has been updated and needs to be
+reviewed. In order to update your existing apps and submit new apps, the Account
+Holder must review and accept the updated agreement by signing in to their
+account: https://developer.apple.com/account.
+
+› Developers must provide their trader status to submit new apps or app updates
+for distribution in the European Union (EU). To comply with the Digital Services
+Act, your trader status must be provided or your apps will be removed from the
+App Store in the EU. For more information, contact an Admin or Account Holder.
+Learn More:
+https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-compliance-information
+
+App Store Connect has agreement updates that must be resolved
+    Error: build command failed.
