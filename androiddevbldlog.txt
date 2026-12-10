@@ -1,0 +1,302 @@
+vviiv@Vivian UCRT64 /c/devbld/swiss-round-calculator/mobile (main)
+$ emulator -list-avds
+Pixel_10_Pro_XL
+Pixel_Tablet
+
+vviiv@Vivian UCRT64 /c/devbld/swiss-round-calculator/mobile (main)
+$ adb devices
+List of devices attached
+emulator-5554   device
+emulator-5556   device
+
+
+vviiv@Vivian UCRT64 /c/devbld/swiss-round-calculator/mobile (main)
+$ npx expo run:android
+✔ Created native directory
+✔ Updated package.json
+» android: userInterfaceStyle: Install expo-system-ui in your project to enable this feature.
+✔ Finished prebuild
+› Building app...
+Starting a Gradle Daemon, 1 incompatible and 1 stopped Daemons could not be reused, use --status for details
+Configuration on demand is an incubating feature.
+
+> Configure project :
+[ExpoRootProject] Using the following versions:
+  - buildTools:  36.0.0
+  - minSdk:      24
+  - compileSdk:  36
+  - targetSdk:   36
+  - ndk:         27.1.12297006
+  - kotlin:      2.1.20
+  - ksp:         2.1.20-2.0.1
+
+> Configure project :app
+ ??  Applying gradle plugin 'expo-max-sdk-override-plugin'
+  [expo-max-sdk-override-plugin] This plugin will find all permissions declared with `android:maxSdkVersion`. If there exists a declaration with the `android:maxSdkVersion` annotation and another one without, the plugin will remove the annotation from the final merged manifest. In order to see a log with the changes run a clean build of the app.
+ ??  Applying gradle plugin 'expo-dev-launcher-gradle-plugin'
+
+> Configure project :expo
+
+Using expo modules
+  - expo-log-box (57.0.5)
+  - expo-constants (57.0.25)
+  - expo-dev-client (57.0.22)
+  - expo-dev-launcher (57.0.23) [1m 5s]
+  - expo-dev-menu (57.0.22)
+  - expo-dev-menu-interface (57.0.0)7s]
+  - expo-json-utils (57.0.2)
+  - expo-manifests (57.0.2)
+
+> Configure project :expo-modules-core
+Linking react-native-worklets native libs into expo-modules-core build tasks
+task ':react-native-worklets:mergeDebugNativeLibs'
+task ':react-native-worklets:mergeReleaseNativeLibs'
+
+> Configure project :expo
+  - expo-modules-core (57.0.26)
+  - expo-updates-interface (57.0.2) 12s]
+  - [?] expo-dom-webview (57.0.1)
+  - [?] expo-asset (57.0.22)
+  - [?] expo-clipboard (57.0.2)
+  - [?] expo-file-system (57.0.7)
+  - [?] expo-font (57.0.4)
+  - [?] expo-haptics (57.0.3)
+  - [?] expo-keep-awake (57.0.2)
+  - [?] expo-linear-gradient (57.0.2)
+  - [?] expo-screen-orientation (57.0.3)
+  - [?] expo-splash-screen (57.0.12)
+  - [?] expo-status-bar (57.0.1)
+
+
+> Task :react-native-worklets:configureCMakeDebug[x86_64]
+[CXX5304] This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+[CXX5304] This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+
+> Task :app:processDebugMainManifest
+C:\devbld\swiss-round-calculator\mobile\android\app\src\debug\AndroidManifest.xml:6:5-162 Warning:
+        application@android:usesCleartextTraffic was tagged at AndroidManifest.xml:6 to replace other declarations but no other declaration present
+C:\devbld\swiss-round-calculator\mobile\android\app\src\debug\AndroidManifest.xml Warning:
+        provider#expo.modules.filesystem.FileSystemFileProvider@android:authorities was tagged at AndroidManifest.xml:0 to replace other declarations but no other declaration present
+
+> Task :app:expoDebugOverrideMaxSdkConflicts
+---------- Expo Max Sdk Override Plugin ----------
+>>> No 'android:maxSdkVersion' conflicts found
+--------------------------------------------------
+
+> Task :react-native-purchases:compileDebugJavaWithJavac
+C:\devbld\swiss-round-calculator\mobile\node_modules\react-native-purchases\android\src\main\java\com\revenuecat\purchases\react\RNPurchasesModule.java:71: warning: [removal] onCatalystInstanceDestroy() in NativeModule has been deprecated and marked for removal
+    public void onCatalystInstanceDestroy() {
+                ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: C:\devbld\swiss-round-calculator\mobile\node_modules\react-native-purchases\android\src\main\java\com\revenuecat\purchases\react\RNPurchasesModule.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 warning
+
+> Task :expo-modules-core:compileDebugKotlin
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/apploader/AppLoaderProvider.kt:34:52 Unchecked cast of 'Class<*>!' to 'Class<out HeadlessAppLoader>'.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:14:8 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:22:8 'typealias ErrorManagerModule = JSLoggerModule' is deprecated. Use JSLoggerModule instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:61:13 'val hostingRuntimeContext: MainRuntime' is deprecated. Use AppContext.runtimeContext instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:271:21 'typealias ErrorManagerModule = JSLoggerModule' is deprecated. Use JSLoggerModule instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:380:21 'val DEFAULT: Int' is deprecated. UIManagerType.DEFAULT will be deleted in the next release of React Native. Use [LEGACY] instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/AppContext.kt:381:10 'class UIManagerModule : ReactContextBaseJavaModule, LifecycleEventListener, UIManager' is deprecated. Deprecated in Java.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/defaultmodules/NativeModulesProxyModule.kt:16:5 'fun Constants(legacyConstantsProvider: () -> Map<String, Any?>): Unit' is deprecated. Use `Constant` or `Property` instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/events/KModuleEventEmitterWrapper.kt:99:21 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/events/KModuleEventEmitterWrapper.kt:108:21 'fun getEventDispatcherForReactTag(context: ReactContext, reactTag: Int): EventDispatcher?' is deprecated. reactTag is no longer needed.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/views/ViewDefinitionBuilder.kt:470:16 'val errorManager: JSLoggerModule?' is deprecated. Use AppContext.jsLogger instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/views/ViewDefinitionBuilder.kt:470:30 'fun reportExceptionToLogBox(codedException: CodedException): Unit' is deprecated. Use appContext.jsLogger.error(...) instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/views/ViewManagerDefinition.kt:41:16 'val errorManager: JSLoggerModule?' is deprecated. Use AppContext.jsLogger instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/java/expo/modules/kotlin/views/ViewManagerDefinition.kt:41:30 'fun reportExceptionToLogBox(codedException: CodedException): Unit' is deprecated. Use appContext.jsLogger.error(...) instead.
+
+> Task :expo-modules-core:buildCMakeDebug[x86_64]
+C/C++: ninja: Entering directory `C:\devbld\swiss-round-calculator\mobile\node_modules\expo-modules-core\android\.cxx\Debug\3a29216z\x86_64'
+C/C++: C:/devbld/swiss-round-calculator/mobile/node_modules/expo-modules-core/android/src/main/cpp/fabric/ExpoComponentDescriptorFactory.cpp:17:5: warning: 'RawPropsParser' is deprecated [-Wdeprecated-declarations]
+C/C++:    17 |     react::RawPropsParser(/*useRawPropsJsiValue=*/true)
+C/C++:       |     ^
+C/C++: C:/devbld/swiss-round-calculator/mobile/node_modules/react-native/ReactCommon/react/renderer/core/RawPropsParser.h:31:5: note: 'RawPropsParser' has been explicitly marked deprecated here
+C/C++:    31 |   [[deprecated]] explicit RawPropsParser(bool /* ignored */) : RawPropsParser() {}
+C/C++:       |     ^
+C/C++: 1 warning generated.
+
+> Task :expo-modules-core:compileDebugJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :expo-constants:compileDebugKotlin
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-constants/android/src/main/java/expo/modules/constants/ConstantsModule.kt:13:5 'fun Constants(legacyConstantsProvider: () -> Map<String, Any?>): Unit' is deprecated. Use `Constant` or `Property` instead.
+
+> Task :expo-manifests:compileDebugKotlin
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-manifests/android/src/main/java/expo/modules/manifests/core/EmbeddedManifest.kt:19:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-manifests/android/src/main/java/expo/modules/manifests/core/EmbeddedManifest.kt:19:86 'fun getLegacyID(): String' is deprecated. Prefer scopeKey or projectId depending on use case.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-manifests/android/src/main/java/expo/modules/manifests/core/ExpoUpdatesManifest.kt:16:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-manifests/android/src/main/java/expo/modules/manifests/core/Manifest.kt:13:3 Deprecations and opt-ins on a method overridden from 'Any' may not be reported.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-manifests/android/src/main/java/expo/modules/manifests/core/Manifest.kt:15:12 'fun getRawJson(): JSONObject' is deprecated. Prefer to use specific field getters.
+
+> Task :expo-dev-menu:compileDebugKotlin
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-menu/android/src/debug/java/com/facebook/react/devsupport/DevMenuSettingsBase.kt:6:8 'class PreferenceManager : Any' is deprecated. Deprecated in Java.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-menu/android/src/debug/java/com/facebook/react/devsupport/DevMenuSettingsBase.kt:18:51 'class PreferenceManager : Any' is deprecated. Deprecated in Java.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-menu/android/src/debug/java/com/facebook/react/devsupport/DevMenuSettingsBase.kt:18:69 'static fun getDefaultSharedPreferences(p0: Context!): SharedPreferences!' is deprecated. Deprecated in Java.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-menu/android/src/debug/java/com/facebook/react/devsupport/DevMenuSettingsBase.kt:51:13 This code uses error suppression for 'NOTHING_TO_OVERRIDE'. While it might compile and work, the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/isw: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-menu/android/src/debug/java/com/facebook/react/devsupport/DevMenuSettingsBase.kt:58:13 This code uses error suppression for 'NOTHING_TO_OVERRIDE'. While it might compile and work, the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/isw: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-menu/android/src/debug/java/expo/modules/devmenu/compose/ui/AppInfo.kt:64:5 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instew: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-menu/android/src/debug/java/expo/modules/devmenu/compose/ui/MenuButton.kt:33:5 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton inw: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-menu/android/src/debug/java/expo/modules/devmenu/compose/ui/Onboarding.kt:70:5 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton inw: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-menu/android/src/debug/java/expo/modules/devmenu/compose/ui/SystemSection.kt:52:3 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instead.
+
+> Task :expo-dev-launcher:compileDebugKotlin
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/models/BranchViewModel.kt:80:31 'val runtimeVersion: String' is deprecated. Use 'runtime' field .
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/screens/BranchScreen.kt:59:9 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/screens/BranchScreen.kt:113:13 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/screens/HomeScreen.kt:53:5 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/screens/SettingsScreen.kt:345:11 'fun TextField(value: String, onValueChange: (String) -> Unit, modifier: Modifier = ..., editable: Boolean = ..., cursorBrush: Brush = ..., textStyle: TextStyle = ..., textAlign: TextAlign = ..., lineHeight: TextUnit = ..., fontSize: TextUnit = ..., letterSpacing: TextUnit = ..., fontWeight: FontWeight? = ..., fontFamily: FontFamily? = ..., singleLine: Boolean = ..., minLines: Int = ..., maxLines: Int = ..., keyboardActions: KeyboardActions = ..., keyboardOptions: KeyboardOptions = ..., visualTransformation: VisualTransformation = ..., interactionSource: MutableInteractionSource? = ..., textColor: Color = ..., content: @Composable() ComposableFunction1<TextFieldScope, Unit>): Unit' is deprecated. This will go to 2.0. Stateless TextFields in Compose do not work correctly in all languages and cause duplication characters and unexpected behaviors.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/ActionButton.kt:32:3 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/AppHeader.kt:98:7 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/AppLoadingErrorDialog.kt:35:26 'fun rememberDialogState(initiallyVisible: Boolean = ...): DialogState' is deprecated. This will go away in 2.0. Use Dialog from the com.composeunstyled package.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/AppLoadingErrorDialog.kt:55:3 'fun Dialog(state: DialogState, properties: DialogProperties = ..., onDismiss: () -> Unit = ..., content: @Composable() ComposableFunction1<DialogScope, Unit>): Unit' is deprecated. This will go away in 2.0. Use Dialog from the com.composeunstyled package.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/AppLoadingErrorDialog.kt:56:5 'fun DialogScope.Scrim(modifier: Modifier = ..., scrimColor: Color = ..., enter: EnterTransition = ..., exit: ExitTransition = ...): Unit' is deprecated. This will go away in 2.0. Use Dialog from the com.composeunstyled package.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/AppLoadingErrorDialog.kt:58:5 'fun DialogScope.DialogPanel(modifier: Modifier = ..., enter: EnterTransition = ..., exit: ExitTransition = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., content: @Composable() ComposableFunction0<Unit>): Unit' is deprecated. This will go away in 2.0. Use Dialog from the com.composeunstyled package.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/AppLoadingErrorDialog.kt:81:11 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/AppLoadingErrorDialog.kt:104:21 'fun rememberDialogState(initiallyVisible: Boolean = ...): DialogState' is deprecated. This will go away in 2.0. Use Dialog from the com.composeunstyled package.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/DevelopmentSession.kt:131:5 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/FetchDevelopmentServersButton.kt:27:5 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/RunningAppCard.kt:43:5 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/ScanQRCodeButton.kt:26:5 'fun Button(onClick: () -> Unit, enabled: Boolean = ..., shape: Shape = ..., backgroundColor: Color = ..., contentColor: Color = ..., contentPadding: PaddingValues = ..., borderColor: Color = ..., borderWidth: Dp = ..., modifier: Modifier = ..., role: Role = ..., indication: Indication? = ..., interactionSource: MutableInteractionSource? = ..., horizontalArrangement: Arrangement.Horizontal = ..., verticalAlignment: Alignment.Vertical = ..., content: @Composable() ComposableFunction1<RowScope, Unit>): Unit' is deprecated. Use UnstyledButton instead.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/compose/ui/ServerUrlInput.kt:62:5 'fun TextField(value: String, onValueChange: (String) -> Unit, modifier: Modifier = ..., editable: Boolean = ..., cursorBrush: Brush = ..., textStyle: TextStyle = ..., textAlign: TextAlign = ..., lineHeight: TextUnit = ..., fontSize: TextUnit = ..., letterSpacing: TextUnit = ..., fontWeight: FontWeight? = ..., fontFamily: FontFamily? = ..., singleLine: Boolean = ..., minLines: Int = ..., maxLines: Int = ..., keyboardActions: KeyboardActions = ..., keyboardOptions: KeyboardOptions = ..., visualTransformation: VisualTransformation = ..., interactionSource: MutableInteractionSource? = ..., textColor: Color = ..., content: @Composable() ComposableFunction1<TextFieldScope, Unit>): Unit' is deprecated. This will go to 2.0. Stateless TextFields in Compose do not work correctly in all languages and cause duplication characters and unexpected behaviors.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/launcher/DevLauncherActivity.kt:10:5 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/launcher/DevLauncherActivity.kt:24:5 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/launcher/DevLauncherRecentlyOpenedAppsRegistry.kt:33:47 Unchecked cast of 'MutableMap<Any?, Any?>' to 'MutableMap<String, Any>'.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/launcher/DevLauncherRecentlyOpenedAppsRegistry.kt:51:27 'fun getRawJson(): JSONObject' is deprecated. Prefer to use specific field getters.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/modules/DevLauncherModule.kt:14:29 'fun getRawJson(): JSONObject' is deprecated. Prefer to use specific field getters.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/react/DevLauncherBridgelessDevSupportManager.kt:44:38 This code uses error suppression for 'NOTHING_TO_OVERRIDE'. While it might compile and work, the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/react/DevLauncherDevSupportManagerFactory.kt:16:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo-dev-launcher/android/src/main/java/expo/modules/devlauncher/DevLauncherPackage.kt:15:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+
+> Task :expo:compileDebugKotlin
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo/android/src/main/java/expo/modules/ExpoModulesPackage.kt:34:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:22:8 'class ReactInstanceManager : Any' is deprecated. Deprecated in Java.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:102:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:102:43 'class ReactInstanceManager : Any' is deprecated. Deprecated in Java.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo/android/src/main/java/expo/modules/ReactActivityDelegateWrapper.kt:103:21 'val reactInstanceManager: ReactInstanceManager' is deprecated. Deprecated in Java.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo/android/src/main/java/expo/modules/fetch/ExpoFetchModule.kt:33:39 'constructor(reactContext: ReactContext): ForwardingCookieHandler' is deprecated. Use the default constructor.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo/android/src/main/java/expo/modules/fetch/NativeResponse.kt:44:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///C:/devbld/swiss-round-calculator/mobile/node_modules/expo/android/src/main/java/expo/modules/fetch/NativeResponse.kt:46:11 'fun deallocate(): Unit' is deprecated. Use sharedObjectDidRelease() instead.
+
+[Incubating] Problems report is available at: file:///C:/devbld/swiss-round-calculator/mobile/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 12m 28s
+561 actionable tasks: 306 executed, 255 from cache
+Starting Metro Bundler
+
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▀ █▀▀██  █▄▄██▀▄█ ▀▀▄█ ▄▄▄▄▄ █
+█ █   █ █▀ ▄ █▀▄▀▀▀▀▄▄▄▀█▀▀▄ ▀█ █   █ █
+█ █▄▄▄█ █▀█ █▄▄▄▀▀▀▀█▄  ▄█▄▀▀▄█ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄█▄█ █▄▀ █ ▀▄▀▄█ █ ▀▄█▄▄▄▄▄▄▄█
+█▄    █▄▄ ▄▄█▄▄▀▄██▀▀▄██ ▄▄▄█ ▄█ █▄█ ██
+█ █▀▀▄▄▄█▄▀▀ ▄██▄▀▄▀█ ▀ █▄█▄  ▄▀▄██▄ ▄█
+████▀▀▄▄ ▄▄█▄▀ ▀▄▄▄▄▀██▀ ▄▄▄▄▀▄▄▀▄  ▀▄█
+█▀▄█▄██▄▀█▀ █▀██▄██▄█▄▀ ▀▀█ ▄ ▀▄▄▄██ ▄█
+█▄▄████▄▀ ▀▀█▄▄▀▄▄ ▄█▀▀ ▀▄▄ ██ ▄▀▄▀▄███
+█▄ ▄ ▀▀▄▀▄██ ▄█▀ ▄█▄▀▄  ██▄▄▄    ▀█▄█ █
+█▀▄█▀▀ ▄█▄ ▄▄▀▀█▄▄▄▄▀▄▀   ▄▄██▄▄█▄▀▄▀▄█
+█▄▀▄▄▀█▄▄▀▀██▀ ▄▄▀▄ █ ▀██▄█ ▄█▄▀▀█▀▄▄ █
+█  ▄ █ ▄ ▄ ▄█▄█▄██  ▀██▄▀█ ▄█▄▄▄▀▄▄ ▀██
+█ █ ██ ▄▄▀▀▄ ▄█▀ █▄▀██ ▄▀▄█▄▄█▀ ▀ ██  █
+█▄███▄█▄▄▀▄▄▄▀▀▀▄▄▄▄▀ █▀ ▄ ▄▄ ▄▄▄ ▀▄▄▄█
+█ ▄▄▄▄▄ █▄▄▄█▀ ▄▄▀█▄█▀  ██▄ █ █▄█ ▄▄ ▄█
+█ █   █ █  ██▄█▄██▄▄▀ █▄▀▄▄ ▄   ▄ ▄ ▀▀█
+█ █▄▄▄█ █ ██ ▄█▀ █▄▀█▀ █████▀  ▀ ██▄▄ █
+█▄▄▄▄▄▄▄█▄██▄████▄▄▄█▄█▄▄▄▄▄███▄▄██▄▄▄█
+
+› Scan the QR code above to open in a development build. (Learn more: https://expo.fyi/start)
+› Metro: exp+swiss-round-calculator://expo-development-client/?url=http%3A%2F%2F192.168.0.126%3A8081
+› Web: http://localhost:8081
+
+› Using development build (Press s to switch to Expo Go)
+› Press ? │ show all commands
+
+› Installing C:\devbld\swiss-round-calculator\mobile\android\app\build\outputs\apk\debug\app-debug.apk
+› Opening exp+swiss-round-calculator://expo-development-client/?url=http%3A%2F%2F192.168.0.126%3A8081 on Pixel_Tablet
+
+› Logs for your project will appear below. Press Ctrl+C to exit.
+Android Bundled 38331ms node_modules\expo\AppEntry.js (1397 modules)
+ ERROR  [RevenueCat] 🤖‼️ BillingWrapper purchases failed to update: DebugMessage: . ErrorCode: ITEMM_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE. No purchases received
+ ERROR  [RevenueCat] 🤖‼️ PurchasesError(code=ProductNotAvailableForPurchaseError, underlyingErrorMeessage=Error updating purchases. DebugMessage: . ErrorCode: ITEM_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='The product is not available for purchase.')
+ ERROR  [RevenueCat] 🤖‼️ BillingWrapper purchases failed to update: DebugMessage: . ErrorCode: ITEMM_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE. No purchases received
+ ERROR  [RevenueCat] 🤖‼️ PurchasesError(code=ProductNotAvailableForPurchaseError, underlyingErrorMeessage=Error updating purchases. DebugMessage: . ErrorCode: ITEM_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='The product is not available for purchase.')
+Android Bundled 139ms node_modules\expo\AppEntry.js (1 module)
+Android Bundled 135ms node_modules\expo\AppEntry.js (1 module)
+› Stopped server
+
+vviiv@Vivian UCRT64 /c/devbld/swiss-round-calculator/mobile (main)
+$ adb install -r android/app/build/outputs/apk/debug/app-debug.apk
+Performing Streamed Install
+Success
+
+vviiv@Vivian UCRT64 /c/devbld/swiss-round-calculator/mobile (main)
+$ npx expo start --dev-client
+Starting project at C:\devbld\swiss-round-calculator\mobile
+Starting Metro Bundler
+
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▀ █▀▀██  █▄▄██▀▄█ ▀▀▄█ ▄▄▄▄▄ █
+█ █   █ █▀ ▄ █▀▄▀▀▀▀▄▄▄▀█▀▀▄ ▀█ █   █ █
+█ █▄▄▄█ █▀█ █▄▄▄▀▀▀▀█▄  ▄█▄▀▀▄█ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄█▄█ █▄▀ █ ▀▄▀▄█ █ ▀▄█▄▄▄▄▄▄▄█
+█▄    █▄▄ ▄▄█▄▄▀▄██▀▀▄██ ▄▄▄█ ▄█ █▄█ ██
+█ █▀▀▄▄▄█▄▀▀ ▄██▄▀▄▀█ ▀ █▄█▄  ▄▀▄██▄ ▄█
+████▀▀▄▄ ▄▄█▄▀ ▀▄▄▄▄▀██▀ ▄▄▄▄▀▄▄▀▄  ▀▄█
+█▀▄█▄██▄▀█▀ █▀██▄██▄█▄▀ ▀▀█ ▄ ▀▄▄▄██ ▄█
+█▄▄████▄▀ ▀▀█▄▄▀▄▄ ▄█▀▀ ▀▄▄ ██ ▄▀▄▀▄███
+█▄ ▄ ▀▀▄▀▄██ ▄█▀ ▄█▄▀▄  ██▄▄▄    ▀█▄█ █
+█▀▄█▀▀ ▄█▄ ▄▄▀▀█▄▄▄▄▀▄▀   ▄▄██▄▄█▄▀▄▀▄█
+█▄▀▄▄▀█▄▄▀▀██▀ ▄▄▀▄ █ ▀██▄█ ▄█▄▀▀█▀▄▄ █
+█  ▄ █ ▄ ▄ ▄█▄█▄██  ▀██▄▀█ ▄█▄▄▄▀▄▄ ▀██
+█ █ ██ ▄▄▀▀▄ ▄█▀ █▄▀██ ▄▀▄█▄▄█▀ ▀ ██  █
+█▄███▄█▄▄▀▄▄▄▀▀▀▄▄▄▄▀ █▀ ▄ ▄▄ ▄▄▄ ▀▄▄▄█
+█ ▄▄▄▄▄ █▄▄▄█▀ ▄▄▀█▄█▀  ██▄ █ █▄█ ▄▄ ▄█
+█ █   █ █  ██▄█▄██▄▄▀ █▄▀▄▄ ▄   ▄ ▄ ▀▀█
+█ █▄▄▄█ █ ██ ▄█▀ █▄▀█▀ █████▀  ▀ ██▄▄ █
+█▄▄▄▄▄▄▄█▄██▄████▄▄▄█▄█▄▄▄▄▄███▄▄██▄▄▄█
+
+› Scan the QR code above to open in a development build. (Learn more: https://expo.fyi/start)
+› Metro: exp+swiss-round-calculator://expo-development-client/?url=http%3A%2F%2F192.168.0.126%3A8081
+› Web: http://localhost:8081
+
+› Using development build (Press s to switch to Expo Go)
+› Press ? │ show all commands
+
+Logs for your project will appear below. Press Ctrl+C to exit.
+Android Bundled 3019ms node_modules\expo\AppEntry.js (1397 modules)
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ ERROR  [RevenueCat] 🤖‼️ Error getting billing config - DebugMessage: An internal error occurred..  ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE.
+ ERROR  [RevenueCat] 🤖‼️ PurchasesError(code=StoreProblemError, underlyingErrorMessage=Error gettinng billing config - DebugMessage: An internal error occurred.. ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='There was a problem with the store.')
+ ERROR  [RevenueCat] 🤖‼️ PurchasesError(code=StoreProblemError, underlyingErrorMessage=Error gettinng billing config - DebugMessage: An internal error occurred.. ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='There was a problem with the store.')
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ ERROR  [RevenueCat] 🤖‼️ Error when fetching products - DebugMessage: An internal error occurred..  ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE.
+ ERROR  [RevenueCat] 🤖‼️ PurchasesError(code=StoreProblemError, underlyingErrorMessage=Error when ffetching products - DebugMessage: An internal error occurred.. ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='There was a problem with the store.')
+ ERROR  [RevenueCat] 🤖‼️ Error fetching offerings - PurchasesError(code=StoreProblemError, underlyiingErrorMessage=Error when fetching products - DebugMessage: An internal error occurred.. ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='There was a problem with the store.')
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ ERROR  [RevenueCat] 🤖‼️ Error when fetching products - DebugMessage: An internal error occurred..  ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE.
+ ERROR  [RevenueCat] 🤖‼️ PurchasesError(code=StoreProblemError, underlyingErrorMessage=Error when ffetching products - DebugMessage: An internal error occurred.. ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='There was a problem with the store.')
+ ERROR  [RevenueCat] 🤖‼️ Error fetching offerings - PurchasesError(code=StoreProblemError, underlyiingErrorMessage=Error when fetching products - DebugMessage: An internal error occurred.. ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='There was a problem with the store.')
+ WARN  [RevenueCat] 🤖‼️ Billing is unavailable. Will retry with backoff. App is in background: falsse
+ ERROR  [RevenueCat] 🤖‼️ Error when fetching products - DebugMessage: An internal error occurred..  ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE.
+ ERROR  [RevenueCat] 🤖‼️ PurchasesError(code=StoreProblemError, underlyingErrorMessage=Error when ffetching products - DebugMessage: An internal error occurred.. ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='There was a problem with the store.')
+ ERROR  [RevenueCat] 🤖‼️ Error fetching offerings - PurchasesError(code=StoreProblemError, underlyiingErrorMessage=Error when fetching products - DebugMessage: An internal error occurred.. ErrorCode: SERVICE_UNAVAILABLE. SubResponseCode: NO_APPLICABLE_SUB_RESPONSE_CODE., message='There was a problem with the store.')
+› Stopped server
+

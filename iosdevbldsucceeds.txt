@@ -1,0 +1,88 @@
+$ eas build --profile development --platform ios
+Resolved "development" environment for the build. Learn more: https://docs.expo.dev/eas/environment-variables/#setting-the-environment-for-your-builds
+No environment variables with visibility "Plain text" and "Sensitive" found for the "development" environment on EAS.
+
+
+
+✔ Using remote iOS credentials (Expo server)
+
+If you provide your Apple account credentials we will be able to generate all necessary build credentials and fully validate them.
+This is optional, but without Apple account access you will need to provide all the missing values manually and we can only run minimal validation on them.
+√ Do you want to log in to your Apple account? ... yes
+
+› Log in to your Apple Developer account to continue
+√ Apple ID: ... vv_ii_nn_cc_ee_nn_tt@yahoo.com.hk
+› Restoring session C:\Users\vviiv\.app-store\auth\vv_ii_nn_cc_ee_nn_tt@yahoo.com.hk\cookie
+› Team Man Chong Wong (39QG22L9DU)
+(node:18848) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+› Provider Man Chong Wong (129159684)
+✔ Logged in Local session
+✔ Bundle identifier registered name.manchongwong.swissroundcalculator
+✔ Synced capabilities: No updates
+✔ Synced capability identifiers: No updates
+✔ Fetched Apple distribution certificates
+√ Generate a new Apple Distribution Certificate? ... yes
+✔ Created Apple distribution certificate
+✔ Created distribution certificate
+√ Select devices for the ad hoc build: » 2 devices selected
+✔ Created new profile: *[expo] name.manchongwong.swissroundcalculator AdHoc 1796654831911
+
+Project Credentials Configuration
+
+Project                   @vviinncceenntt/swiss-round-calculator
+Bundle Identifier         name.manchongwong.swissroundcalculator
+
+Ad Hoc Configuration
+
+Distribution Certificate
+Serial Number             7126337CF2AEBE540D2470C69DD6FECD
+Expiration Date           Tue, 07 Dec 2027 22:29:57 GMT+0800
+Apple Team                39QG22L9DU (Man Chong Wong (Individual))
+Updated                   7 minutes ago
+
+Provisioning Profile
+Developer Portal ID       DWZT5NGU76
+Status                    active
+Expiration                Tue, 07 Dec 2027 22:29:57 GMT+0800
+Apple Team                39QG22L9DU (Man Chong Wong (Individual))
+Provisioned devices       - iPhone 11 Pro (UDID: 00008030-000C4DD13440802E)
+                          - iPhone (UDID: 00008150-00010CE22203C01C)
+Updated                   6 minutes ago
+
+All credentials are ready to build @vviinncceenntt/swiss-round-calculator (name.manchongwong.swissroundcalculator)
+
+
+Compressing project files and uploading to EAS Build. Learn more: https://expo.fyi/eas-build-archive
+✔ Compressed project files 58s (173 MB)
+Your project archive is 173 MB. You can reduce its size and the time it takes to upload by excluding files that are unnecessary for the build process in .easignore file. Learn more: https://expo.fyi/eas-build-archive
+✔ Uploaded to EAS 53s
+⌛️ Computing the project fingerprint is taking longer than expected...
+⏩ To skip this step, set the environment variable: EAS_SKIP_AUTO_FINGERPRINT=1
+✔ Computed project fingerprint
+
+See logs: https://expo.dev/accounts/vviinncceenntt/projects/swiss-round-calculator/builds/8cf428a8-4cf0-43a8-b93e-7f1fec7e7bb6
+
+Waiting for build to complete. You can press Ctrl+C to exit.
+✔ Build finished
+
+  ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+  █ ▄▄▄▄▄ █▄ █▄▄ ▄ █ █ █▀▀▄▄▀██▄▀ ███▀▀ ▀▀▀ █ ▄▄▄▄▄ █
+  █ █   █ █ ▄█    ▄█   ▀█▄▀  ▄██▄  ▄▄██  █ ▄█ █   █ █
+  █ █▄▄▄█ █▄ ▀█▄▀▄▀▀▀▄▄▄▀ ▄▄▄ █▀ ▀▀█▄█ █ ▀███ █▄▄▄█ █
+  █▄▄▄▄▄▄▄█▄▀ ▀▄█ █▄▀▄█▄▀ █▄█ █ █ ▀▄█▄█ ▀ █ █▄▄▄▄▄▄▄█
+  █▄▄  ▀█▄▀    ▄ ▀▀█ █ ▄█▄  ▄▄▄▄ ▀ █ ▄██▀█▄█▄▀▀▄ ▄▀▄█                                                 █▀▀▀▄▄▄▄ ▀ ▄ ▀█▄▀ ██▄▄█ █ ██ █  █  ▄▄▀█▀█ █▄▄ ▄ ▄▀█                                                 █▄▀██  ▄▄▀█▄ ▀▀▀ ▀▀▄▀    ▄  ▀█▄▄ ▀▀█▄▄   ▄ █ ▀▄ ▄ █                                                 █ █▀ ▀▀▄▀ ▀  ▄▀▀█▀▀█ ▀██▄█  ▀ █ █▀▀▀▀█▄ █▄  █▀█▄ ▀█                                                 █ █    ▄▀█▄█▄▄█ ▄ ▄▀██▀▄▀▀██▄█▄▄▄ █▀▄█▄▄▀ █▄▄ ▀▄█ █                                                 █▀█▄█▀ ▄▀ █▄▀ ▄▄▄▄ ▀█▄▀▄ ▀▀ █▀ ▀▀█▄▄  ▀▄▀  ▀██▀█  █
+  █▄▄█ ▄ ▄▀▀  ▀▀█▄ ▄▄  ▄ ▀▄███▄ ▀▀▀▀▄▄ █▄▄▄██ ▀▀▄████
+  █▄ ▀▄ ▄▄▄  █ █▄▄▄▀▀ ▀▄▀ ▄▄▄ ▄▄█ █▀▀▄▀ ▄▀  ▄▄▄ █▀███                                                 █▀█▀▄ █▄█ █  ▀▄██▄█ ▀   █▄█ ▀█ ▄█▀██▀ ▀▀▄ █▄█ ▄▄  █                                                 █▀██▀ ▄▄  ▄ ▄█ ███▀▀▀  ▄ ▄  ▀   ▀▀▄▀▄█  █▄▄▄▄▄▄█ ▀█                                                 █▀▀  ▀ ▄█▀ ▀█▄█▄▀█ █▄█▄ ▄▄▄▄▀█ █▀▄▀ ██▄▄▀█▄███▀▄▀ █                                                 █▀ █▀▀█▄██▄▀▄ ▀█  ▄▄▀▄█▀██ █▀  █ █ ▄ ▀▀  ▀  █▀▀█▄▄█                                                 █▀▄█▄ ▀▄█▄▄█▄▄▄▀ █▄█ ▄ ██ ▀▀▀    ██▄ █ █▀█ ▄ ▄███▄█                                                 █ ▀▄███▄▀▀▀▀▀▄ ▀ ▀█ ▀█▄ ▀   ▄█ ▄▄▀█▄▄▀▄█▀ ▄▀   ▀▄██                                                 █▀ ██▀ ▄█    ▄▄ ██ ██ ██ ██ ▄▀█▄ █▀█  ▀▀▄█▄▄▄ ▀▄  █
+  ██ ▀▀█▄▄  ▄▀▄▀▀▄ ▄ ▀ █ ▄█ ▀▀▀▀  ▄▀▀█▄▄▄▄█ ▀█ █▀█▄██
+  █▄▄▄███▄▄ ███▄█ ▀ █▀▄█▄ ▄▄▄  ███▀▄  ██ █▀ ▄▄▄ ▄ ▀ █
+  █ ▄▄▄▄▄ ███▀▄█▀▀ ▄█▄█▀█ █▄█ ▀▀▀█▀█ ▄▀▀▀▄▀ █▄█  ▄▀ █
+  █ █   █ █▀▀ ▀█ ██ ▀▀▀▄▄ ▄▄▄▄█ ▀▀▀███ █▀▄▄  ▄▄ ▄████
+  █ █▄▄▄█ █ █    ▄▀▄ █ █ ▄████▀█▀ ▄ ▀ ▀▀▄▀███▄  ▀ ▄▄█
+  █▄▄▄▄▄▄▄█▄▄█▄████▄█▄▄▄███▄█▄▄█▄▄██▄▄█▄▄▄██▄█▄█▄▄▄▄█
+
+
+🍏 Open this link on your iOS devices (or scan the QR code) to install the app:
+https://expo.dev/accounts/vviinncceenntt/projects/swiss-round-calculator/builds/8cf428a8-4cf0-43a8-b93e-7f1fec7e7bb6
+
+✨ New: run your build in Expo Simulators, cloud Android and iOS simulators for you and your agents. https://docs.expo.dev/preview/simulators/get-started/?utm_source=eas-cli&utm_medium=cli&utm_campaign=simulators-launch

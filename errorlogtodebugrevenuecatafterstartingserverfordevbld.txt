@@ -1,0 +1,586 @@
+🍏 Open this link on your iOS devices (or scan the QR code) to install the app:
+https://expo.dev/accounts/vviinncceenntt/projects/swiss-round-calculator/builds/8cf428a8-4cf0-43a8-b93e-7f1fec7e7bb6
+
+✨ New: run your build in Expo Simulators, cloud Android and iOS simulators for you and your agents. https://docs.expo.dev/preview/simulators/get-started/?utm_source=eas-cli&utm_medium=cli&utm_campaign=simulators-launch
+
+vviiv@Vivian UCRT64 /c/devbld/swiss-round-calculator/mobile (main)
+$ npx expo start --dev-client
+Starting project at C:\devbld\swiss-round-calculator\mobile
+Starting Metro Bundler
+
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▀ █▀▀██  █▄▄██▀▄█ ▀▀▄█ ▄▄▄▄▄ █
+█ █   █ █▀ ▄ █▀▄▀▀▀▀▄▄▄▀█▀▀▄ ▀█ █   █ █
+█ █▄▄▄█ █▀█ █▄▄▄▀▀▀▀█▄  ▄█▄▀▀▄█ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄█▄█ █▄▀ █ ▀▄▀▄█ █ ▀▄█▄▄▄▄▄▄▄█
+█▄  ▄▄▀▄ ▄▄▄█▄▄▀▄██▀▀▄██ ▄▄▄█ ▄█ █▄█ ██
+█▀  ▄▀▀▄▀█▀█ ▄██▄ ▄▀█ ▀ █▄█▄  ▄▀▄██▄ ▄█
+█▀█▀█▀▄▄▀   ▄▀ ▀▄▄▄▄▀██▀ ▄▄▄▄▀▄▄▀▄  ▀▄█
+██ ▄██▄▄██▄▄█▀██▄██▄█▄▀ ▀▀█ ▄ ▀▄▄▄██ ▄█
+██▄█ █▀▄▀▄▀██▄▄▀▄▄ ▄█▀▀ ▀▄▄ ██ ▄▀▄▀▄███
+█▄ █▀▄█▄▄█ ▀ ▄█▀ ▄█▄▀▄  ██▄▄▄    ▀█▄█ █
+█▀█▀▄▀▄▄▄▀▀▄▄▀▀█▄▄▄▄▀▄▀   ▄▄██▄▄█▄▀▄▀▄█
+█▀█▀▀  ▄█▀  █▀ ▄▄▀▄ █ ▀██▄█ ▄█▄▀▀█▀▄▄ █
+█ ▄   ▀▄  ▀▀█▄█▄██  ▀██▄▀█ ▄█▄▄▄▀▄▄ ▀██
+█ █▄▀▄ ▄█  ▀ ▄█▀ █▄▀██ ▄▀▄█▄▄█▀ ▀ ██  █
+█▄██▄██▄█ ▄▀▄▀▀▀▄▄▄▄▀ █▀ ▄ ▄▄ ▄▄▄ ▀▄▄▄█
+█ ▄▄▄▄▄ █▄ ▀█▀ ▄▄▀█▄█▀  ██▄ █ █▄█ ▄▄ ▄█
+█ █   █ █ █ █▄█▄██▄▄▀ █▄▀▄▄ ▄   ▄ ▄ ▀▀█
+█ █▄▄▄█ █ ▄█ ▄█▀ █▄▀█▀ █████▀  ▀ ██▄▄ █
+█▄▄▄▄▄▄▄█▄█▄▄████▄▄▄█▄█▄▄▄▄▄███▄▄██▄▄▄█
+
+› Scan the QR code above to open in a development build. (Learn more: https://expo.fyi/start)
+› Metro: exp+swiss-round-calculator://expo-development-client/?url=http%3A%2F%2F192.168.0.127%3A8081
+› Web: http://localhost:8081
+
+› Using development build (Press s to switch to Expo Go)
+› Press ? │ show all commands
+
+Logs for your project will appear below. Press Ctrl+C to exit.
+iOS Bundled 29972ms node_modules\expo\AppEntry.js (1395 modules)
+ DEBUG  [RevenueCat] ℹ️ Configuring SDK using RevenueCat's UserDefaults suite.
+ DEBUG  [RevenueCat] 👤 Identifying App User ID
+ DEBUG  [RevenueCat] ℹ️ Observing StoreKit.Transaction.updates
+ DEBUG  [RevenueCat] ℹ️ Debug logging enabled
+ DEBUG  [RevenueCat] ℹ️ SDK Version - 5.103.2
+ DEBUG  [RevenueCat] ℹ️ Bundle ID - name.manchongwong.swissroundcalculator
+ DEBUG  [RevenueCat] ℹ️ System Version - Version 26.5.1 (Build 23F81)
+ DEBUG  [RevenueCat] ℹ️ Not using a simulator.
+ DEBUG  [RevenueCat] 👤 No initial App User ID
+ DEBUG  [RevenueCat] ℹ️ Purchases is configured with informational response verification
+ DEBUG  [RevenueCat] ℹ️ Purchases is configured with StoreKit version 2
+ DEBUG  [RevenueCat] ℹ️ Observing StoreKit.PurchaseIntent.intents
+ DEBUG  [RevenueCat] ℹ️ Delegate set
+ DEBUG  [RevenueCat] ℹ️ ProductEntitlementMapping cache is stale, updating from network.
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetProductEntitlementMappingOperation: Started
+ DEBUG  [RevenueCat] ℹ️ GetRemoteConfigOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/product_enntitlement_mapping
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request POST /v1/config/appp
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/product_entitlement_mapping'
+ DEBUG  [RevenueCat] ℹ️ API request started: POST '/v1/config/app'
+ DEBUG  [RevenueCat] ℹ️ Finished syncing all cached transaction metadata
+ DEBUG  [RevenueCat] ℹ️ API request completed: POST '/v1/config/app' (200)
+ DEBUG  [RevenueCat] ℹ️ Received remote config with 7 active topics (ad_rewards, checkpoint_rules, pproduct_entitlement_mapping, sdk_settings, sources, ui_config, workflows) and 7 changed topics (ad_rewards, checkpoint_rules, product_entitlement_mapping, sdk_settings, sources, ui_config, workflows).
+ DEBUG  [RevenueCat] ℹ️ Persisted remote config for domain 'app' with 7 active topics and 1 referencced blobs.
+ DEBUG  [RevenueCat] ℹ️ GetRemoteConfigOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: POST /v1/config/app, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ Diagnostics collection decision: disabled, as determined by local SDK configguration.
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/product_entitlement_mapping' (200)
+ DEBUG  [RevenueCat] ℹ️ ProductEntitlementMapping cache updated from network.
+ DEBUG  [RevenueCat] ℹ️ GetProductEntitlementMappingOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/product_entitlement_mapping, 0 requests left inn the queue
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c/offerings' (200)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ HealthReportAvailabilityOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c/health_report_availability
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/health_report_availability'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c/health_report_availability' (200)
+ DEBUG  [RevenueCat] ℹ️ HealthReportAvailabilityOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ GetCustomerInfoOperation: Started
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/health_report_availability, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c' (201)
+ DEBUG  [RevenueCat] ℹ️ Sending latest CustomerInfo to delegate.
+ DEBUG  [RevenueCat] 😻 CustomerInfo updated from network.
+ DEBUG  [RevenueCat] ℹ️ GetCustomerInfoOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ Vending CustomerInfo from cache.
+ DEBUG  [RevenueCat] ℹ️ Vending CustomerInfo from cache.
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings'
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Network operation 'GetOfferingsOperation' found with the same cache key 'GettOfferingsOpe…'. Skipping request.
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ Found an existing request for products: ["name_manchongwong_swissroundcalcullator"], appending to completion
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ Attribute set locally: [SubscriberAttribute] key: $attConsentStatus value: ddenied setTime: 2026-12-07 15:09:34 +0000. It will be synced to the backend when the app backgrounds/foregrounds or when a purchase is made.
+ DEBUG  [RevenueCat] ℹ️ PostSubscriberAttributesOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request POST /v1/subscribeers/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c/attributes
+ DEBUG  [RevenueCat] ℹ️ API request started: POST '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c/attributes'
+ DEBUG  [RevenueCat] ℹ️ API request completed: POST '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47755aa51b8ba5cc9274c/attributes' (200)
+ INFO  [RevenueCat] ℹ️ Marking attributes as synced for App User ID: $RCAnonymousID:a6a9f97577ca47555aa51b8ba5cc9274c:
+ attributes: ["$attConsentStatus": [SubscriberAttribute] key: $attConsentStatus value: denied setTime: 2026-12-07 15:09:34 +0000]
+ DEBUG  [RevenueCat] ℹ️ Found 1 unsynced attributes for App User ID: $RCAnonymousID:a6a9f97577ca47555aa51b8ba5cc9274c
+ DEBUG  [RevenueCat] ℹ️ Unsynced attributes: ["$attConsentStatus": [SubscriberAttribute] key: $attCoonsentStatus value: denied setTime: 2026-12-07 15:09:34 +0000]
+ DEBUG  [RevenueCat] 😻 Subscriber attributes synced successfully for App User ID: $RCAnonymousID:a6a9f97577ca4755aa51b8ba5cc9274c
+ DEBUG  [RevenueCat] ℹ️ PostSubscriberAttributesOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: POST /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/attributes, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+iOS Bundled 116ms node_modules\expo\AppEntry.js (1 module)
+ DEBUG  [RevenueCat] ℹ️ Configuring SDK using RevenueCat's UserDefaults suite.
+ DEBUG  [RevenueCat] 👤 Identifying App User ID
+ DEBUG  [RevenueCat] ℹ️ Debug logging enabled
+ DEBUG  [RevenueCat] ℹ️ Observing StoreKit.Transaction.updates
+ DEBUG  [RevenueCat] ℹ️ SDK Version - 5.103.2
+ DEBUG  [RevenueCat] ℹ️ Bundle ID - name.manchongwong.swissroundcalculator
+ DEBUG  [RevenueCat] ℹ️ System Version - Version 26.5.1 (Build 23F81)
+ DEBUG  [RevenueCat] ℹ️ Not using a simulator.
+ DEBUG  [RevenueCat] 👤 No initial App User ID
+ DEBUG  [RevenueCat] ℹ️ Purchases is configured with informational response verification
+ DEBUG  [RevenueCat] ℹ️ Purchases is configured with StoreKit version 2
+ DEBUG  [RevenueCat] ℹ️ Observing StoreKit.PurchaseIntent.intents
+ DEBUG  [RevenueCat] ℹ️ Delegate set
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ GetRemoteConfigOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c/offerings
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request POST /v1/config/appp
+ DEBUG  [RevenueCat] ℹ️ API request started: POST '/v1/config/app'
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings'
+ DEBUG  [RevenueCat] ℹ️ API request completed: POST '/v1/config/app' (204)
+ DEBUG  [RevenueCat] ℹ️ Remote config was not modified. Keeping cached configuration.
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ GetRemoteConfigOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: POST /v1/config/app, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ Diagnostics collection decision: disabled, as determined by local SDK configguration.
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ HealthReportAvailabilityOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c/health_report_availability
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/health_report_availability'
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c/health_report_availability' (200)
+ DEBUG  [RevenueCat] ℹ️ HealthReportAvailabilityOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/health_report_availability, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ GetCustomerInfoOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c' (200)
+ DEBUG  [RevenueCat] 😻 CustomerInfo updated from network.
+ DEBUG  [RevenueCat] ℹ️ GetCustomerInfoOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ Finished syncing all cached transaction metadata
+iOS Bundled 108ms node_modules\expo\AppEntry.js (1 module)
+ INFO  [RevenueCat] ℹ️ Purchases instance already set with the same configuration. Ignoring duplicatte call.
+ DEBUG  [RevenueCat] ℹ️ Delegate set
+ DEBUG  [RevenueCat] ℹ️ Vending CustomerInfo from cache.
+ DEBUG  [RevenueCat] ℹ️ Vending CustomerInfo from cache.
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings'
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Network operation 'GetOfferingsOperation' found with the same cache key 'GettOfferingsOpe…'. Skipping request.
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ Found an existing request for products: ["name_manchongwong_swissroundcalcullator"], appending to completion
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Aa6a9f97577ca4755aa51b8ba5cc9274c/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca47555aa51b8ba5cc9274c/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Aa6a9f97577ca4755aaa51b8ba5cc9274c/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+iOS Bundled 1390ms node_modules\expo\AppEntry.js (1 module)
+ DEBUG  [RevenueCat] ℹ️ Configuring SDK using RevenueCat's UserDefaults suite.
+ DEBUG  [RevenueCat] 👤 Identifying App User ID
+ DEBUG  [RevenueCat] ℹ️ Debug logging enabled
+ DEBUG  [RevenueCat] ℹ️ SDK Version - 5.103.2
+ DEBUG  [RevenueCat] ℹ️ Bundle ID - name.manchongwong.swissroundcalculator
+ DEBUG  [RevenueCat] ℹ️ Observing StoreKit.Transaction.updates
+ DEBUG  [RevenueCat] ℹ️ System Version - Version 18.2 (Build 22C152)
+ DEBUG  [RevenueCat] ℹ️ Not using a simulator.
+ DEBUG  [RevenueCat] 👤 No initial App User ID
+ DEBUG  [RevenueCat] ℹ️ Purchases is configured with informational response verification
+ DEBUG  [RevenueCat] ℹ️ Purchases is configured with StoreKit version 2
+ DEBUG  [RevenueCat] ℹ️ Observing StoreKit.PurchaseIntent.intents
+ DEBUG  [RevenueCat] ℹ️ Delegate set
+ DEBUG  [RevenueCat] ℹ️ ProductEntitlementMapping cache is stale, updating from network.
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetProductEntitlementMappingOperation: Started
+ DEBUG  [RevenueCat] ℹ️ GetRemoteConfigOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/product_enntitlement_mapping
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request POST /v1/config/appp
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/product_entitlement_mapping'
+ DEBUG  [RevenueCat] ℹ️ API request started: POST '/v1/config/app'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/product_entitlement_mapping' (200)
+ DEBUG  [RevenueCat] ℹ️ ProductEntitlementMapping cache updated from network.
+ DEBUG  [RevenueCat] ℹ️ API request completed: POST '/v1/config/app' (200)
+ DEBUG  [RevenueCat] ℹ️ Received remote config with 7 active topics (ad_rewards, checkpoint_rules, pproduct_entitlement_mapping, sdk_settings, sources, ui_config, workflows) and 7 changed topics (ad_rewards, checkpoint_rules, product_entitlement_mapping, sdk_settings, sources, ui_config, workflows).
+ DEBUG  [RevenueCat] ℹ️ GetProductEntitlementMappingOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/product_entitlement_mapping, 0 requests left inn the queue
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/offerings'
+ DEBUG  [RevenueCat] ℹ️ Persisted remote config for domain 'app' with 7 active topics and 1 referencced blobs.
+ DEBUG  [RevenueCat] ℹ️ GetRemoteConfigOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: POST /v1/config/app, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ Diagnostics collection decision: disabled, as determined by local SDK configguration.
+ DEBUG  [RevenueCat] ℹ️ Diagnostics collection is disabled. Discarding 1 persisted diagnostic eventss.
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60/offerings' (200)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ HealthReportAvailabilityOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/health_report_availability
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/health_report_availability'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60/health_report_availability' (200)
+ DEBUG  [RevenueCat] ℹ️ HealthReportAvailabilityOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/health_report_availability, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ GetCustomerInfoOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60' (201)
+ DEBUG  [RevenueCat] ℹ️ Sending latest CustomerInfo to delegate.
+ DEBUG  [RevenueCat] 😻 CustomerInfo updated from network.
+ DEBUG  [RevenueCat] ℹ️ GetCustomerInfoOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ Finished syncing all cached transaction metadata
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ Vending CustomerInfo from cache.
+ DEBUG  [RevenueCat] ℹ️ Vending CustomerInfo from cache.
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/offerings'
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Network operation 'GetOfferingsOperation' found with the same cache key 'GettOfferingsOpe…'. Skipping request.
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ Found an existing request for products: ["name_manchongwong_swissroundcalcullator"], appending to completion
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/offerings'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ Attribute set locally: [SubscriberAttribute] key: $attConsentStatus value: ddenied setTime: 2026-12-07 15:21:37 +0000. It will be synced to the backend when the app backgrounds/foregrounds or when a purchase is made.
+ DEBUG  [RevenueCat] ℹ️ Found 1 unsynced attributes for App User ID: $RCAnonymousID:cc83db620ef640dddbe9c94196060ca60
+ DEBUG  [RevenueCat] ℹ️ Unsynced attributes: ["$attConsentStatus": [SubscriberAttribute] key: $attCoonsentStatus value: denied setTime: 2026-12-07 15:21:37 +0000]
+ ERROR  [RevenueCat] 🍎‼️ There was a problem with the App Store.
+ WARN  [RevenueCat] ⚠️ Error fetching AppTransaction: 'unknown'
+ WARN  [RevenueCat] ⚠️ Couldn't find previous transactions or an AppTransaction.
+ DEBUG  [RevenueCat] ℹ️ Vending CustomerInfo from cache.
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/offerings'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ PostSubscriberAttributesOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request POST /v1/subscribeers/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/attributes
+ DEBUG  [RevenueCat] ℹ️ API request started: POST '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60/attributes'
+ DEBUG  [RevenueCat] ℹ️ API request completed: POST '/v1/subscribers/$RCAnonymousID%3Acc83db620ef6400ddbe9c94196060ca60/attributes' (200)
+ INFO  [RevenueCat] ℹ️ Marking attributes as synced for App User ID: $RCAnonymousID:cc83db620ef640dddbe9c94196060ca60:
+ attributes: ["$attConsentStatus": [SubscriberAttribute] key: $attConsentStatus value: denied setTime: 2026-12-07 15:21:37 +0000]
+ DEBUG  [RevenueCat] ℹ️ Found 1 unsynced attributes for App User ID: $RCAnonymousID:cc83db620ef640dddbe9c94196060ca60
+ DEBUG  [RevenueCat] ℹ️ Unsynced attributes: ["$attConsentStatus": [SubscriberAttribute] key: $attCoonsentStatus value: denied setTime: 2026-12-07 15:21:37 +0000]
+ DEBUG  [RevenueCat] 😻 Subscriber attributes synced successfully for App User ID: $RCAnonymousID:cc83db620ef640ddbe9c94196060ca60
+ DEBUG  [RevenueCat] ℹ️ PostSubscriberAttributesOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: POST /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/attributes, 0 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ applicationWillEnterForeground
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/offerings'
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ Finished syncing all cached transaction metadata
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ applicationWillEnterForeground
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/offerings'
+ DEBUG  [RevenueCat] ℹ️ API request failed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings' (<>): 已取消
+ DEBUG  [RevenueCat] ℹ️ API source https://api.revenuecat.com/ is healthy despite the request failinng; not failing over.
+ DEBUG  [RevenueCat] ℹ️ Retrying request using fallback host: GET /v1/subscribers/$RCAnonymousID%3Accc83db620ef640ddbe9c94196060ca60/offerings
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings, 1 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ Starting the next request in the queue, <Request: httpMethod=GET
+path=/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/offerings
+headers=["X-Client-Bundle-ID": "name.manchongwong.swissroundcalculator", "X-Is-Debug-Build": "true", "X-Is-Backgrounded": "false", "X-Client-Build-Version": "1", "X-StoreKit2-Enabled": "true", "X-StoreKit-Version": "2", "X-Retry-Count": "0", "X-Is-Sandbox": "true", "X-Platform-Device": "iPhone12,3", "X-Platform-Version": "Version 18.2 (Build 22C152)", "X-Installation-Method": "cocoapods", "X-Platform": "iOS", "X-Platform-Flavor-Version": "11.1.0", "X-Platform-Flavor": "react-native", "content-type": "application/json", "X-Version": "5.103.2", "X-Observer-Mode-Enabled": "false", "Authorization": "Bearer appl_BNmfolGBOpvUJbJRXOkysElnZxW", "X-Preferred-Locales": "zh_Hant_HK,en_HK,fr_HK", "X-Storefront": "USA", "X-Apple-Device-Identifier": "5E061635-3CDA-402B-B0F6-FEBDAB65D295", "X-Client-Version": "1.0.0"]
+retried=false
+>
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/offerings'
+ DEBUG  [RevenueCat] ℹ️ Finished syncing all cached transaction metadata
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60/offerings' (200)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ applicationWillEnterForeground
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/offerings
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/offerings'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ applicationWillEnterForeground
+ DEBUG  [RevenueCat] ℹ️ Finished syncing all cached transaction metadata
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/offerings'
+ DEBUG  [RevenueCat] ℹ️ API request failed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings' (<>): 已取消
+ DEBUG  [RevenueCat] ℹ️ API source https://api.revenuecat.com/ is healthy despite the request failinng; not failing over.
+ DEBUG  [RevenueCat] ℹ️ Retrying request using fallback host: GET /v1/subscribers/$RCAnonymousID%3Accc83db620ef640ddbe9c94196060ca60/offerings
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings, 1 requests left in the queue
+ DEBUG  [RevenueCat] ℹ️ Starting the next request in the queue, <Request: httpMethod=GET
+path=/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/offerings
+headers=["X-Platform-Version": "Version 18.2 (Build 22C152)", "X-Retry-Count": "0", "X-Platform-Flavor": "react-native", "X-Preferred-Locales": "zh_Hant_HK,en_HK,fr_HK", "X-Storefront": "USA", "X-Version": "5.103.2", "X-Client-Version": "1.0.0", "X-StoreKit2-Enabled": "true", "X-Is-Backgrounded": "false", "Authorization": "Bearer appl_BNmfolGBOpvUJbJRXOkysElnZxW", "X-Client-Build-Version": "1", "X-Is-Sandbox": "true", "X-Client-Bundle-ID": "name.manchongwong.swissroundcalculator", "X-Platform-Device": "iPhone12,3", "content-type": "application/json", "X-Is-Debug-Build": "true", "X-Platform": "iOS", "X-StoreKit-Version": "2", "X-Installation-Method": "cocoapods", "X-Observer-Mode-Enabled": "false", "X-Apple-Device-Identifier": "5E061635-3CDA-402B-B0F6-FEBDAB65D295", "X-Platform-Flavor-Version": "11.1.0"]
+retried=false
+>
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/offerings'
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ Finished syncing all cached transaction metadata
+ DEBUG  [RevenueCat] ℹ️ Vending CustomerInfo from cache.
+ DEBUG  [RevenueCat] ℹ️ Vending CustomerInfo from cache.
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Offerings cache is stale, updating from network in foreground
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Started
+ DEBUG  [RevenueCat] ℹ️ There are no requests currently running, starting request GET /v1/subscriberrs/$RCAnonymousID%3Acc83db620ef640ddbe9c94196060ca60/offerings
+ DEBUG  [RevenueCat] ℹ️ API request started: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbbe9c94196060ca60/offerings'
+ DEBUG  [RevenueCat] ℹ️ No cached Offerings, fetching from network
+ DEBUG  [RevenueCat] ℹ️ Network operation 'GetOfferingsOperation' found with the same cache key 'GettOfferingsOpe…'. Skipping request.
+ DEBUG  [RevenueCat] ℹ️ API request completed: GET '/v1/subscribers/$RCAnonymousID%3Acc83db620ef640dddbe9c94196060ca60/offerings' (304)
+ DEBUG  [RevenueCat] ℹ️ No existing products cached, starting store products request for: ["name_mannchongwong_swissroundcalculator"]
+ DEBUG  [RevenueCat] ℹ️ Found an existing request for products: ["name_manchongwong_swissroundcalcullator"], appending to completion
+ DEBUG  [RevenueCat] ℹ️ GetOfferingsOperation: Finished
+ DEBUG  [RevenueCat] ℹ️ Serial request done: GET /v1/subscribers/$RCAnonymousID%3Acc83db620ef640ddbee9c94196060ca60/offerings, 0 requests left in the queue
+ DEBUG  [RevenueCat] 😻 Store products request received response
+ DEBUG  [RevenueCat] ℹ️ Store products request finished
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 🍎‼️ Error fetching offerings - 無法完成操作。（RevenueCat.OfferingsManager.Errror錯誤1。）
+There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ ERROR  [RevenueCat] 😿‼️ There is an issue with your configuration. Check the underlying error for  more details.
+More information: https://rev.cat/sdk-troubleshooting There's a problem with your configuration. None of the products registered in the RevenueCat dashboard could be fetched from App Store Connect (or the StoreKit Configuration file if one is being used).
+More information: https://rev.cat/why-are-offerings-empty
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+ DEBUG  [RevenueCat] ℹ️ setting reserved attribute: $attConsentStatus
+ DEBUG  [RevenueCat] ℹ️ Background task started: com.revenuecat.flushAllEvents
+
